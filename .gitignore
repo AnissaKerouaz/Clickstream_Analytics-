@@ -1,3 +1,4 @@
 data/*
 azurite_data/*
 /.env
+clickstreamVenv/*
