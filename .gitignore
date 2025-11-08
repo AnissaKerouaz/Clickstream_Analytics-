@@ -1,0 +1,5 @@
+*.json
+*.csv
+/clickstream-env
+/azurite_data
+/__blobstorage__
