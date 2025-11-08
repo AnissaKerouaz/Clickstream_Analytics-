@@ -3,3 +3,7 @@
 /clickstream-env
 /azurite_data
 /__blobstorage__
+data/*
+azurite_data/*
+/.env
+clickstreamVenv/*
